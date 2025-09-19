@@ -1,0 +1,6 @@
+﻿  RawSocketPacketBuilder.cpp
+D:\Проекты\RawSocketPacketBuilder\RawSocketPacketBuilder.cpp(222): warning C4715: forming_package: значение возвращается не при всех путях выполнения
+D:\Проекты\RawSocketPacketBuilder\RawSocketPacketBuilder.cpp(65): warning C4715: perevod: значение возвращается не при всех путях выполнения
+D:\Проекты\RawSocketPacketBuilder\RawSocketPacketBuilder.cpp(58,28): warning C4244: +=: преобразование "double" в "int", возможна потеря данных
+D:\Проекты\RawSocketPacketBuilder\RawSocketPacketBuilder.cpp(305,29): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  RawSocketPacketBuilder.vcxproj -> D:\Проекты\RawSocketPacketBuilder\x64\Debug\RawSocketPacketBuilder.exe
